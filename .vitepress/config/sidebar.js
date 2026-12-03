@@ -11,6 +11,10 @@ export default {
               collapsed: false,
               items: [
                 {
+                  text: "12 月",
+                  link: "/vpn/test/2026/12",
+                },
+                {
                   text: "11 月",
                   link: "/vpn/test/2026/11",
                 },
