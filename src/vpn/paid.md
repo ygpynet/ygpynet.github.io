@@ -160,7 +160,7 @@
 <Img src="https://i.imgur.com/rV2J2ys.jpeg" alt="“云帆”测试报告" />
 :::
 
-## 星维 <Badge type="tip" text="中转机场" />
+<!-- ## 星维 <Badge type="tip" text="中转机场" />
 
 低至 8 元购买 160GB/30 天套餐。
 
@@ -177,4 +177,4 @@
 
 ::: tip
 双人成行邀请 100% 返利可用于购买套餐。
-:::
+::: -->
