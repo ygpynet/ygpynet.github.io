@@ -182,51 +182,5 @@
         "details": "三网优化<br>流畅体验"
       }
     }
-  },
-  {
-    "id": 9,
-    "title": "云帆",
-    "link": "https://b.yfgo.cc/#/register?code=tBotdrfU",
-    "slots": {
-      "Home": {
-        "image": "/images/vpn/paid/yunfan/home.webp",
-        "details": "畅享原生画质，隐私安全无忧"
-      },
-      "Doc": {
-        "image": "/images/vpn/paid/yunfan/doc.webp",
-        "details": "输入 YUNFAN 优惠 -20%"
-      },
-      "Sidebar": {
-        "image": "/images/vpn/paid/yunfan/sidebar.webp",
-        "details": "中转 + 专线线路<br>低至 9 元 100GB"
-      },
-      "Aside": {
-        "image": "/images/vpn/paid/yunfan/aside.webp",
-        "details": "全球多地节点<br>港/台/美家宽节点"
-      }
-    }
-  },
-  {
-    "id": 10,
-    "title": "星维",
-    "link": "https://xinweicloud.com/?mode=register&invite=IXXzBBaN",
-    "slots": {
-      "Home": {
-        "image": "/images/vpn/paid/xinwei/home.webp",
-        "details": "流媒体全解锁，三网高速线路"
-      },
-      "Doc": {
-        "image": "/images/vpn/paid/xinwei/doc.webp",
-        "details": "低至 8.00 元 160GB | 双人成行邀请 100% 返利可用于购买套餐"
-      },
-      "Sidebar": {
-        "image": "/images/vpn/paid/xinwei/sidebar.webp",
-        "details": "中转线路<br>完成双人成行活动低至 8 元 160GB"
-      },
-      "Aside": {
-        "image": "/images/vpn/paid/xinwei/aside.webp",
-        "details": "可靠抗封协议<br>全年无惧失联"
-      }
-    }
   }
 ]
