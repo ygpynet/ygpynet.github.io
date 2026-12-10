@@ -171,8 +171,8 @@
 - 群组：<Link href="https://t.me/xinweicloud" />
 
 ::: details
-<Img src="https://i.imgur.com/ObWEsZW.png" alt="“云帆”价格详情" />
-<Img src="https://i.imgur.com/O1ynyIm.png" alt="“云帆”测试报告" />
+<Img src="https://i.imgur.com/ObWEsZW.png" alt="“星维”价格详情" />
+<Img src="https://i.imgur.com/O1ynyIm.png" alt="“星维”测试报告" />
 :::
 
 ::: tip
