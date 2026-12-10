@@ -145,7 +145,7 @@
 <Img src="https://i.imgur.com/AY5dIbq.jpeg" alt="“极速 Cloud”测试报告" />
 :::
 
-## 云帆 <Badge type="tip" text="中转机场" /> <Badge type="warning" text="专线机场" />
+<!-- ## 云帆 <Badge type="tip" text="中转机场" /> <Badge type="warning" text="专线机场" />
 
 使用优惠劵 `YUNFAN` 享 8 折购买“云帆 系列”套餐。
 
@@ -158,7 +158,7 @@
 ::: details
 <Img src="https://i.imgur.com/0xABjAX.png" alt="“云帆”价格详情" />
 <Img src="https://i.imgur.com/rV2J2ys.jpeg" alt="“云帆”测试报告" />
-:::
+::: -->
 
 <!-- ## 星维 <Badge type="tip" text="中转机场" />
 
