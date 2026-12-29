@@ -182,5 +182,28 @@
         "details": "三网优化<br>流畅体验"
       }
     }
+  },
+  {
+    "id": 9,
+    "title": "逸云",
+    "link": "https://yiyunplus.com/sign-up/?code=9run8WJi",
+    "slots": {
+      "Home": {
+        "image": "/images/vpn/paid/yiyun/home.webp",
+        "details": "支持 Netflix、Disney+、YouTube 等流媒体"
+      },
+      "Doc": {
+        "image": "/images/vpn/paid/yiyun/doc.webp",
+        "details": "输入 YY80 优惠 -20%"
+      },
+      "Sidebar": {
+        "image": "/images/vpn/paid/yiyun/sidebar.webp",
+        "details": "中转线路<br>低至 9.9 元 60GB"
+      },
+      "Aside": {
+        "image": "/images/vpn/paid/yiyun/aside.webp",
+        "details": "稳定使用<br>ChatGPT、Claude、Gemini"
+      }
+    }
   }
 ]

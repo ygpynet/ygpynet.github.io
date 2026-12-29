@@ -145,36 +145,17 @@
 <Img src="https://i.imgur.com/AY5dIbq.jpeg" alt="“极速 Cloud”测试报告" />
 :::
 
-<!-- ## 云帆 <Badge type="tip" text="中转机场" /> <Badge type="warning" text="专线机场" />
+## 逸云 <Badge type="tip" text="中转机场" />
 
-使用优惠劵 `YUNFAN` 享 8 折购买“云帆 系列”套餐。
+使用优惠劵 `YY80` 享 8 折购买“逸云系列”套餐。
 
-- 节点：香港、新加坡、台湾、越南、日本、美国、德国、英国、巴西、阿根廷、加拿大……
+- 节点：美国、香港、日本、韩国、菲律宾
 - 协议：Hysteria、VLESS
-- 网站：<Link href="https://b.yfgo.cc/#/register?code=tBotdrfU" />
-- 频道：<Link href="https://t.me/yunfanplus_notify" />
-- 群组：<Link href="https://t.me/yunfanplus" />
+- 网站：<Link href="https://yiyunplus.com/sign-up/?code=9run8WJi" />
+- 频道：<Link href="https://t.me/yiyunchannel" />
+- 群组：<Link href="https://t.me/yiyungroup" />
 
 ::: details
-<Img src="https://i.imgur.com/0xABjAX.png" alt="“云帆”价格详情" />
-<Img src="https://i.imgur.com/rV2J2ys.jpeg" alt="“云帆”测试报告" />
-::: -->
-
-<!-- ## 星维 <Badge type="tip" text="中转机场" />
-
-低至 8 元购买 160GB/30 天套餐。
-
-- 节点：美国、日本、新加坡、韩国、香港、马来西亚、英国……
-- 协议：VLESS
-- 网站：<Link href="https://xinweicloud.com/?mode=register&invite=IXXzBBaN" />
-- 频道：-
-- 群组：<Link href="https://t.me/xinweicloud" />
-
-::: details
-<Img src="https://i.imgur.com/ObWEsZW.png" alt="“星维”价格详情" />
-<Img src="https://i.imgur.com/O1ynyIm.png" alt="“星维”测试报告" />
+<Img src="https://i.imgur.com/GLqImmN.png" alt="“逸云”价格详情" />
+<Img src="https://i.imgur.com/xPOebdv.png" alt="“逸云”测试报告" />
 :::
-
-::: tip
-双人成行邀请 100% 返利可用于购买套餐。
-::: -->
