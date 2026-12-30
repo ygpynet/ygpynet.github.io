@@ -157,5 +157,5 @@
 
 ::: details
 <Img src="https://i.imgur.com/GLqImmN.png" alt="“逸云”价格详情" />
-<Img src="https://i.imgur.com/Xz2i68h.png" alt="“逸云”测试报告" />
+<Img src="https://i.imgur.com/KrOXTMO.png" alt="“逸云”测试报告" />
 :::
