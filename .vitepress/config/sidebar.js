@@ -7,8 +7,18 @@ export default {
           text: "试用机场",
           items: [
             {
-              text: "2026 年",
+              text: "2027 年",
               collapsed: false,
+              items: [
+                {
+                  text: "1 月",
+                  link: "/vpn/test/2027/01",
+                },
+              ],
+            },
+            {
+              text: "2026 年",
+              collapsed: true,
               items: [
                 {
                   text: "12 月",
@@ -168,7 +178,10 @@ export default {
   "/changelog/": [
     {
       text: "更新日志",
-      items: [{ text: "2026 年", link: "/changelog/2026" }],
+      items: [
+        { text: "2027 年", link: "/changelog/2027" },
+        { text: "2026 年", link: "/changelog/2026" },
+      ],
     },
   ],
 };
