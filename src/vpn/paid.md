@@ -55,7 +55,7 @@
 <Img src="https://i.imgur.com/YhpKrnz.jpeg" alt="“糖果云”测试报告" />
 :::
 
-## BiuBiu <Badge type="warning" text="专线机场" />
+<!-- ## BiuBiu <Badge type="warning" text="专线机场" />
 
 使用优惠码 `ygpy` 享 9 折购买“BiuBiu 系列”套餐。
 
@@ -68,9 +68,9 @@
 ::: details
 <Img src="https://i.imgur.com/uO1G8IR.png" alt="“BiuBiu”价格详情" />
 <Img src="https://i.imgur.com/D2ihlwP.png" alt="“BiuBiu”测试报告" />
-:::
+::: -->
 
-## 山海机场 <Badge type="info" text="直连机场" /> <Badge type="tip" text="中转机场" /> <Badge type="warning" text="专线机场" />
+<!-- ## 山海机场 <Badge type="info" text="直连机场" /> <Badge type="tip" text="中转机场" /> <Badge type="warning" text="专线机场" />
 
 使用优惠券 `ygpy` 享 9.5 折购买“山海机场系列”套餐。
 
@@ -87,7 +87,7 @@
 ::: details
 <Img src="https://i.imgur.com/xUYjbao.png" alt="“山海机场”价格详情" />
 <Img src="https://i.imgur.com/WGiC8uO.png" alt="“山海机场”测试报告" />
-:::
+::: -->
 
 ## 乌龟加速 <Badge type="tip" text="中转机场" />
 
