@@ -205,5 +205,28 @@
         "details": "稳定使用<br>ChatGPT、Claude、Gemini"
       }
     }
+  },
+  {
+    "id": 10,
+    "title": "云帆",
+    "link": "https://b.yfgo.cc/#/register?code=tBotdrfU",
+    "slots": {
+      "Home": {
+        "image": "/images/vpn/paid/yunfan/home.webp",
+        "details": "畅享原生画质，隐私安全无忧"
+      },
+      "Doc": {
+        "image": "/images/vpn/paid/yunfan/doc.webp",
+        "details": "输入 YUNFAN 优惠 -20%"
+      },
+      "Sidebar": {
+        "image": "/images/vpn/paid/yunfan/sidebar.webp",
+        "details": "中转 + 专线线路<br>低至 9 元 100GB"
+      },
+      "Aside": {
+        "image": "/images/vpn/paid/yunfan/aside.webp",
+        "details": "全球多地节点<br>港/台/美家宽节点"
+      }
+    }
   }
 ]
